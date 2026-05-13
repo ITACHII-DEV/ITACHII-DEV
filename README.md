@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Karan kumar aka ITACHII-DEV 👋 | Python Automation Developer from Bihar
 
-<!--
-**ITACHII-DEV/ITACHII-DEV** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**I build bots that save time. Phone = My Laptop** 💚
 
-Here are some ideas to get you started:
+### 🔥 What I Do
+- 🤖 Telegram Bots with Python - 500+ active users
+- 📱 Instagram DM Automation for businesses  
+- 🐧 Linux + Termux Expert - Host websites from phone
+- ⚡ API Integration & Web Scraping
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack
+`Python` `Termux` `Linux` `Git` `python-telegram-bot` `yt-dlp` `FFmpeg` `Apache`
+
+### 📌 Pinned Projects
+1. **Monster-Bot-v4** - All-in-one YouTube/Insta/Terabox Downloader
+2. **Insta-Auto-DM** - 24x7 customer reply bot for shops
+3. **Termux-Portfolio** - Website hosted from Android
+
+### 📫 Contact Me
+**Email:** karannn1621@gmail.com | **Location:** Muzaffarpur, Bihar  
+**Open to:** Python Developer Internships & Freelance Bot Projects
+
+"10th pass with 1st class skills" 😈
